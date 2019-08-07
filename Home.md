@@ -4,4 +4,4 @@ setup:<br />
 `sudo apt-get install -y nodejs`<br />
 
 TODO:<br />
-https://devcenter.heroku.com/articles/getting-started-with-nodejs?singlepage=true#provision-add-ons
+https://www.apollographql.com/docs/apollo-server/v1/example/
